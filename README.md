@@ -20,6 +20,7 @@ des chiffres mesurés, et les échecs racontés franchement :
 | **[synapse](https://github.com/nicobatberger-design/synapse)** | Le moteur de mémoire de ce « cerveau » : un graphe de connaissances typé qui relie les règles, les procédures et les mémoires d'un agent IA, pour qu'il commence chaque tâche avec le bon contexte. Python, sans aucune dépendance. |
 | **[modular-quantum-trainability](https://github.com/nicobatberger-design/modular-quantum-trainability)** | Recherche indépendante et reproductible sur les circuits quantiques modulaires : une loi de profondeur *g\*(L) ≈ 1,2/√L*, une prédiction annoncée avant le calcul puis confirmée, et les résultats négatifs publiés aussi. |
 | **[opr-app](https://github.com/nicobatberger-design/opr-app)** | Application hors ligne pour relever les réserves de chantier sur le plan et éditer le procès-verbal d'OPR. [Essayer](https://nicobatberger-design.github.io/opr-app/). |
+| **[skp-local-converter](https://github.com/nicobatberger-design/skp-local-converter)** | Convertisseur local de fichiers SketchUp `.skp` en `.glb` pour Blender et les visionneuses 3D : le modèle n'est jamais envoyé à un service en ligne, les textures sont intégrées et la conversion est couverte par des tests automatisés. |
 
 #### Contribution : un bug de Claude Code trouvé à la source
 
